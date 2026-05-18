@@ -38,5 +38,5 @@ export const VideoSection = async () => {
     );
   });
 
-  return <Carousel title="Son_Videolar" items={videoCards} />;
+  return <Carousel title="./Son_Videolar" items={videoCards} />;
 };

@@ -26,12 +26,9 @@ export const MediumSection = () => {
   return (
     <div className="mt-10">
       <Carousel
-        title="Medium_Yazilari"
+        title="./Medium_Yazıları"
         items={posts.map((p) => (
-          <MediumCard
-            key={p.id}
-            post={p}
-          />
+          <MediumCard key={p.id} post={p} />
         ))}
       />
     </div>

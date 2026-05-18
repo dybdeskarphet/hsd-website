@@ -34,5 +34,5 @@ export const InstagramSection = async () => {
 
   const postCards = postIds.map((id) => <InstagramCard key={id} postId={id} />);
 
-  return <Carousel title="Instagram_Akisi" items={postCards} />;
+  return <Carousel title="./Instagram_Akışı" items={postCards} />;
 };

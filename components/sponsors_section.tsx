@@ -9,9 +9,11 @@ export const SponsorsSection = async () => {
 
   return (
     <div className="mt-20 mb-20">
-      <SectionHeader 
-        title="Sponsorlarımız" 
-        Icon={(props) => <PxlKitIcon icon={Heart} size={32} colorful {...props} />} 
+      <SectionHeader
+        title="Sponsorlarımız"
+        Icon={(props) => (
+          <PxlKitIcon icon={Heart} size={32} colorful {...props} />
+        )}
       />
 
       <div className="flex flex-wrap justify-center gap-8 sm:gap-12 max-w-5xl mx-auto px-4">
