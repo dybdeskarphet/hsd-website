@@ -1,5 +1,6 @@
 "use client";
 
+import { motion } from "framer-motion";
 import { SocialButton } from "@/components/buttons";
 import Image from "next/image";
 import { useEffect, useState } from "react";
@@ -51,13 +52,34 @@ export const Header = () => {
       {/* Left side of the header (header, socials) */}
       <div className="flex flex-col items-center md:flex-row md:items-center">
         <div className="flex flex-col">
-          <Image
-            src={theme === "dark" ? "/hsd-logo.png" : "/hsd-logo-black.png"}
-            alt="HSD Visual"
-            width={500}
-            height={500}
-            className="object-contain mb-5 md:mr-10 md:mb-0 w-full max-w-[260px] sm:max-w-md"
-          />
+          <motion.div
+            initial={{ filter: "drop-shadow(0px 0px 0 rgba(0,0,0,0))", x: 0, y: 0 }}
+            whileHover={{
+              x: [0, -1, 1, 0],
+              y: [0, 0.5, -0.5, 0],
+              filter: [
+                "drop-shadow(8px 8px 0 var(--color-hsd-accent))",
+                "drop-shadow(4px 4px 0 var(--color-hsd-accent))",
+                "drop-shadow(8px 8px 0 var(--color-hsd-accent))",
+              ],
+              transition: {
+                duration: 0.4,
+                repeat: Infinity,
+                ease: "linear",
+              }
+            }}
+            className="cursor-pointer"
+          >
+            <Image
+              src={
+                theme === "dark" ? "/hsd-logo-white.png" : "/hsd-logo-black.png"
+              }
+              alt="HSD Visual"
+              width={500}
+              height={500}
+              className="object-contain mb-5 md:mr-10 md:mb-0 w-full max-w-[260px] sm:max-w-md"
+            />
+          </motion.div>
         </div>
 
         <div className="flex flex-col justify-end mb-8">
