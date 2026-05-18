@@ -53,20 +53,21 @@ export const Header = () => {
       <div className="flex flex-col items-center md:flex-row md:items-center">
         <div className="flex flex-col">
           <motion.div
-            initial={{ filter: "drop-shadow(0px 0px 0 rgba(0,0,0,0))", x: 0, y: 0 }}
+            initial={{
+              filter: "drop-shadow(0px 0px 0 rgba(0,0,0,0))",
+              y: 0,
+            }}
             whileHover={{
-              x: [0, -1, 1, 0],
-              y: [0, 0.5, -0.5, 0],
-              filter: [
-                "drop-shadow(8px 8px 0 var(--color-hsd-accent))",
-                "drop-shadow(4px 4px 0 var(--color-hsd-accent))",
-                "drop-shadow(8px 8px 0 var(--color-hsd-accent))",
-              ],
+              y: -2,
+              x: -2,
+              filter:
+                theme === "dark"
+                  ? "drop-shadow(7px 7px 0 var(--color-hsd-accent))"
+                  : "drop-shadow(2px 2px 0 rgb(from var(--color-foreground) r g b / 0.5))",
               transition: {
-                duration: 0.4,
-                repeat: Infinity,
-                ease: "linear",
-              }
+                duration: 0.2,
+                ease: "easeOut",
+              },
             }}
             className="cursor-pointer"
           >
