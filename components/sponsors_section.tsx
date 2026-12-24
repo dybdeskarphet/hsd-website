@@ -58,6 +58,14 @@ export const SponsorsSection = async () => {
             </div>
           </div>
         ))}
+
+        {/* Empty placeholder slot */}
+        <div
+          aria-hidden="true"
+          className="bg-foreground/5 border-2 border-dashed border-foreground/20 p-8 flex items-center justify-center min-w-[200px] min-h-[120px]"
+        >
+          <div className="w-48 h-20" />
+        </div>
       </div>
     </div>
   );

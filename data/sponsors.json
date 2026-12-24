@@ -1,10 +1,5 @@
 [
   {
-    "name": "Huawei",
-    "logo": "/hsd-logo-black.png",
-    "logoDark": "/hsd-logo-white.png"
-  },
-  {
     "name": "Hepa Coffee",
     "logo": "/sponsors/hepa-light.webp",
     "logoDark": "/sponsors/hepa-dark.webp"
