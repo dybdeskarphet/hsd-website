@@ -3,5 +3,6 @@ export interface TeamMember {
   surname: string;
   rank: string;
   department: string;
-  image: string;
+  image?: string;
+  linkedin?: string;
 }
