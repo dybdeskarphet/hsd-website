@@ -1,14 +1,17 @@
 [
   {
     "name": "Huawei",
-    "logo": "/hsd-logo-white.png"
+    "logo": "/hsd-logo-black.png",
+    "logoDark": "/hsd-logo-white.png"
   },
   {
-    "name": "Sponsor 2",
-    "logo": "/hsd-logo-white.png"
+    "name": "Hepa Coffee",
+    "logo": "/sponsors/hepa-light.webp",
+    "logoDark": "/sponsors/hepa-dark.webp"
   },
   {
-    "name": "Sponsor 3",
-    "logo": "/hsd-logo-white.png"
+    "name": "Gold Cup Coffee",
+    "logo": "/sponsors/goldcup-light.webp",
+    "logoDark": "/sponsors/goldcup-dark.webp"
   }
 ]
