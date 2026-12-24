@@ -21,13 +21,34 @@ export const SponsorsSection = async () => {
           <div key={index} className="group relative">
             <div className="md:grayscale md:hover:grayscale-0 transition-all duration-300">
               <div className="bg-foreground/20 border-2 border-foreground/10 p-8 hover:border-hsd-accent transition-colors flex items-center justify-center min-w-[200px] min-h-[120px]">
-                <Image
-                  src={sponsor.logo}
-                  alt={sponsor.name}
-                  width={180}
-                  height={90}
-                  className="object-contain"
-                />
+                <div className="relative w-48 h-20">
+                  {sponsor.logoDark ? (
+                    <>
+                      <Image
+                        src={sponsor.logo}
+                        alt={sponsor.name}
+                        fill
+                        sizes="192px"
+                        className="object-contain block dark:hidden"
+                      />
+                      <Image
+                        src={sponsor.logoDark}
+                        alt={sponsor.name}
+                        fill
+                        sizes="192px"
+                        className="object-contain hidden dark:block"
+                      />
+                    </>
+                  ) : (
+                    <Image
+                      src={sponsor.logo}
+                      alt={sponsor.name}
+                      fill
+                      sizes="192px"
+                      className="object-contain"
+                    />
+                  )}
+                </div>
               </div>
             </div>
 
