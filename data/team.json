@@ -1,30 +1,57 @@
 [
   {
-    "name": "İsim",
-    "surname": "Soyisim",
-    "rank": "Lider",
+    "name": "Zeynep",
+    "surname": "Öksüz",
+    "rank": "Kampüs Elçisi",
     "department": "Yönetim",
-    "image": "/hsd-logo-white.png"
+    "image": "/team/zeynep-oksuz.webp",
+    "linkedin": "https://www.linkedin.com/in/zeynepoksuz/"
   },
   {
-    "name": "İsim",
-    "surname": "Soyisim",
-    "rank": "Departman",
-    "department": "Teknik",
-    "image": "/hsd-logo-white.png"
+    "name": "Esra",
+    "surname": "Yayın",
+    "rank": "Kampüs Elçisi Yardımcısı",
+    "department": "Yönetim",
+    "image": "/team/esra-yayin.webp",
+    "linkedin": "https://www.linkedin.com/in/esrayayın/"
   },
   {
-    "name": "İsim",
-    "surname": "Soyisim",
-    "rank": "Üye",
-    "department": "Tasarım",
-    "image": "/hsd-logo-white.png"
+    "name": "Sena",
+    "surname": "Abdal",
+    "rank": "Başkan",
+    "department": "Sosyal Medya Komitesi",
+    "image": "/team/sena-abdal.webp",
+    "linkedin": "https://www.linkedin.com/in/sena-a-908582352/"
   },
   {
-    "name": "İsim",
-    "surname": "Soyisim",
-    "rank": "Üye",
-    "department": "Sosyal Medya",
-    "image": "/hsd-logo-white.png"
+    "name": "Mehmet Emre",
+    "surname": "Akkaş",
+    "rank": "Başkan",
+    "department": "Organizasyon Komitesi",
+    "image": "/team/mehmet-emre-akkas.webp",
+    "linkedin": "https://www.linkedin.com/in/mehmet-emre-akkaş/"
+  },
+  {
+    "name": "Ahmet Selim",
+    "surname": "Semiz",
+    "rank": "Başkan",
+    "department": "Medium Komitesi",
+    "image": "/team/ahmet-selim-semiz.webp",
+    "linkedin": "https://www.linkedin.com/in/ahmet-selim-semiz/"
+  },
+  {
+    "name": "Ozan",
+    "surname": "Yavuz",
+    "rank": "Başkan",
+    "department": "Teknik Komite",
+    "image": "/team/ozan-yavuz.webp",
+    "linkedin": "https://www.linkedin.com/in/ozan-yavuz-978b06203/"
+  },
+  {
+    "name": "Naz",
+    "surname": "Çelik",
+    "rank": "Başkan",
+    "department": "PR ve Tanıtım Komitesi",
+    "linkedin": "https://www.linkedin.com/in/naz-çelik-264851368/"
   }
 ]
